@@ -1,0 +1,37 @@
+[
+  {
+    "query": "person walking near entrance",
+    "relevant_timestamps": ["00:01:15", "00:04:30"],
+    "video": "sample_video.mp4",
+    "tolerance_sec": 3.0,
+    "notes": "Tests spatial object query"
+  },
+  {
+    "query": "two people talking",
+    "relevant_timestamps": ["00:02:00", "00:07:45"],
+    "video": "sample_video.mp4",
+    "tolerance_sec": 3.0,
+    "notes": "Tests multi-object relational query"
+  },
+  {
+    "query": "red vehicle parked",
+    "relevant_timestamps": ["00:05:10"],
+    "video": "sample_video.mp4",
+    "tolerance_sec": 5.0,
+    "notes": "Tests color + object attribute query"
+  },
+  {
+    "query": "unusual activity in corridor",
+    "relevant_timestamps": ["00:09:20", "00:12:00"],
+    "video": "sample_video.mp4",
+    "tolerance_sec": 5.0,
+    "notes": "Tests open-ended semantic query"
+  },
+  {
+    "query": "person carrying a bag",
+    "relevant_timestamps": ["00:03:30"],
+    "video": "sample_video.mp4",
+    "tolerance_sec": 3.0,
+    "notes": "Tests object attribute + action query"
+  }
+]

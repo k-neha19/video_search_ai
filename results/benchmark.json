@@ -1,0 +1,15 @@
+{
+  "input_path": "sample.mp4",
+  "total_frames_extracted": 14,
+  "embedding_dim": 512,
+  "ingestion_time_sec": 0.73,
+  "embedding_time_sec": 13.0,
+  "indexing_time_sec": 0.08,
+  "total_pipeline_time_sec": 13.83,
+  "embedding_throughput_fps": 1.1,
+  "peak_memory_mb": 23.8,
+  "fps_setting": 1.0,
+  "batch_size": 32,
+  "scene_detection": false,
+  "model": "openai/clip-vit-base-patch32"
+}

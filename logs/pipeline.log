@@ -1,0 +1,331 @@
+2026-04-22 12:04:19,351 [INFO] __main__ — ============================================================
+2026-04-22 12:04:19,352 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-22 12:04:19,353 [INFO] __main__ — ============================================================
+2026-04-22 12:06:13,342 [INFO] __main__ — ============================================================
+2026-04-22 12:06:13,347 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-22 12:06:13,348 [INFO] __main__ — ============================================================
+2026-04-22 12:23:37,445 [INFO] __main__ — ============================================================
+2026-04-22 12:23:37,445 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-22 12:23:37,446 [INFO] __main__ — ============================================================
+2026-04-22 12:28:55,204 [INFO] __main__ — ============================================================
+2026-04-22 12:28:55,205 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-22 12:28:55,205 [INFO] __main__ — ============================================================
+2026-04-22 12:28:55,493 [INFO] ingestion — Video: sample.mp4 | FPS: 29.97 | Duration: 00:00:13 | Frames: 400
+2026-04-22 12:28:55,815 [INFO] ingestion — Extracted 14 frames in 0.32s (43.4 frames/sec) from 'sample.mp4'
+2026-04-22 12:28:55,817 [INFO] ingestion — Total frames extracted: 14
+2026-04-22 12:28:55,818 [INFO] __main__ — Extracted 14 frames in 0.61s
+2026-04-22 12:28:55,818 [INFO] __main__ — ============================================================
+2026-04-22 12:28:55,819 [INFO] __main__ — STEP 2/3: Generating CLIP embeddings
+2026-04-22 12:28:55,819 [INFO] __main__ — ============================================================
+2026-04-22 12:28:55,819 [INFO] embed — Loading CLIP model 'openai/clip-vit-base-patch32' on CPU...
+2026-04-22 12:28:57,387 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 12:28:57,705 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:28:57,707 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-22 12:28:58,185 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:28:58,665 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-22 12:28:59,013 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:28:59,305 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:28:59,626 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:28:59,676 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:28:59,755 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:00,263 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:29:00,590 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:00,634 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:01,065 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:01,102 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:01,155 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:01,543 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:01,592 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:01,652 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:02,025 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 12:29:02,345 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-22 12:29:02,686 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/vocab.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:02,770 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:02,906 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:03,947 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/merges.txt "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:03,990 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt "HTTP/1.1 200 OK"
+2026-04-22 12:29:04,051 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt "HTTP/1.1 200 OK"
+2026-04-22 12:29:04,409 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:04,442 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:04,512 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:05,068 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:29:05,434 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:05,489 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:05,671 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:07,463 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:29:07,510 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-22 12:29:07,905 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-22 12:29:08,266 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:29:08,592 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-22 12:29:09,078 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/xet-read-token/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268 "HTTP/1.1 200 OK"
+2026-04-22 12:30:25,634 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-22 12:30:25,944 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32 "HTTP/1.1 200 OK"
+2026-04-22 12:30:26,353 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/main "HTTP/1.1 200 OK"
+2026-04-22 12:30:26,837 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-22 12:30:27,150 [INFO] embed — CLIP model loaded. Device: CPU
+2026-04-22 12:30:27,463 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/refs%2Fpr%2F66 "HTTP/1.1 200 OK"
+2026-04-22 12:30:27,789 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:30:28,112 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors "HTTP/1.1 302 Found"
+2026-04-22 12:30:28,583 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/xet-read-token/c237dc49a33fc61debc9276459120b7eac67e7ef "HTTP/1.1 200 OK"
+2026-04-22 12:36:34,985 [INFO] __main__ — ============================================================
+2026-04-22 12:36:34,987 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-22 12:36:34,988 [INFO] __main__ — ============================================================
+2026-04-22 12:36:35,176 [INFO] ingestion — Video: sample.mp4 | FPS: 29.97 | Duration: 00:00:13 | Frames: 400
+2026-04-22 12:36:35,454 [INFO] ingestion — Extracted 14 frames in 0.28s (50.6 frames/sec) from 'sample.mp4'
+2026-04-22 12:36:35,455 [INFO] ingestion — Total frames extracted: 14
+2026-04-22 12:36:35,456 [INFO] __main__ — Extracted 14 frames in 0.47s
+2026-04-22 12:36:35,456 [INFO] __main__ — ============================================================
+2026-04-22 12:36:35,457 [INFO] __main__ — STEP 2/3: Generating CLIP embeddings
+2026-04-22 12:36:35,457 [INFO] __main__ — ============================================================
+2026-04-22 12:36:35,457 [INFO] embed — Loading CLIP model 'openai/clip-vit-base-patch32' on CPU...
+2026-04-22 12:36:36,862 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:37,193 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:37,194 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-22 12:36:37,506 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:37,816 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:38,129 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:38,476 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:38,874 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:36:38,941 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:36:39,291 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:39,630 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:36:39,696 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:36:40,024 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:36:40,095 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-22 12:36:40,477 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:36:40,554 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-22 12:36:40,899 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:41,240 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-22 12:36:42,895 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-22 12:36:42,975 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-22 12:36:43,345 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:43,667 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:43,999 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-22 12:36:44,341 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:44,681 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32 "HTTP/1.1 200 OK"
+2026-04-22 12:36:45,048 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/main "HTTP/1.1 200 OK"
+2026-04-22 12:36:45,401 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-22 12:36:45,806 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/refs%2Fpr%2F66 "HTTP/1.1 200 OK"
+2026-04-22 12:36:45,956 [INFO] embed — CLIP model loaded. Device: CPU
+2026-04-22 12:36:46,121 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-22 12:36:46,422 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors "HTTP/1.1 302 Found"
+2026-04-25 19:46:20,913 [INFO] __main__ — ============================================================
+2026-04-25 19:46:20,915 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-25 19:46:20,916 [INFO] __main__ — ============================================================
+2026-04-25 19:46:21,156 [INFO] ingestion — Video: sample.mp4 | FPS: 29.97 | Duration: 00:00:13 | Frames: 400
+2026-04-25 19:46:21,424 [INFO] ingestion — Extracted 14 frames in 0.27s (52.4 frames/sec) from 'sample.mp4'
+2026-04-25 19:46:21,426 [INFO] ingestion — Total frames extracted: 14
+2026-04-25 19:46:21,426 [INFO] __main__ — Extracted 14 frames in 0.51s
+2026-04-25 19:46:21,427 [INFO] __main__ — ============================================================
+2026-04-25 19:46:21,427 [INFO] __main__ — STEP 2/3: Generating CLIP embeddings
+2026-04-25 19:46:21,428 [INFO] __main__ — ============================================================
+2026-04-25 19:46:21,428 [INFO] embed — Loading CLIP model 'openai/clip-vit-base-patch32' on CPU...
+2026-04-25 19:46:22,323 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:22,629 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:22,913 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:22,917 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 19:46:23,214 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:23,505 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:23,787 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:24,073 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:46:24,112 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 19:46:24,422 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:24,713 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:46:24,737 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 19:46:25,023 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:46:25,048 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 19:46:25,383 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:46:25,412 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 19:46:25,723 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:26,016 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 19:46:27,576 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:46:27,611 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 19:46:27,941 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:28,246 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:28,559 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-25 19:46:28,904 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:29,198 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32 "HTTP/1.1 200 OK"
+2026-04-25 19:46:29,530 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/main "HTTP/1.1 200 OK"
+2026-04-25 19:46:29,830 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-25 19:46:30,399 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/refs%2Fpr%2F66 "HTTP/1.1 200 OK"
+2026-04-25 19:46:30,532 [INFO] embed — CLIP model loaded. Device: CPU
+2026-04-25 19:46:30,681 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:46:30,957 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors "HTTP/1.1 302 Found"
+2026-04-25 19:51:01,895 [INFO] __main__ — ============================================================
+2026-04-25 19:51:01,896 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-25 19:51:01,896 [INFO] __main__ — ============================================================
+2026-04-25 19:51:02,020 [INFO] ingestion — Video: sample.mp4 | FPS: 29.97 | Duration: 00:00:13 | Frames: 400
+2026-04-25 19:51:02,251 [INFO] ingestion — Extracted 14 frames in 0.23s (60.8 frames/sec) from 'sample.mp4'
+2026-04-25 19:51:02,252 [INFO] ingestion — Total frames extracted: 14
+2026-04-25 19:51:02,252 [INFO] __main__ — Extracted 14 frames in 0.36s
+2026-04-25 19:51:02,253 [INFO] __main__ — ============================================================
+2026-04-25 19:51:02,253 [INFO] __main__ — STEP 2/3: Generating CLIP embeddings
+2026-04-25 19:51:02,253 [INFO] __main__ — ============================================================
+2026-04-25 19:54:49,316 [INFO] __main__ — ============================================================
+2026-04-25 19:54:49,316 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-25 19:54:49,317 [INFO] __main__ — ============================================================
+2026-04-25 19:54:49,327 [INFO] ingestion — Video: sample.mp4 | FPS: 29.97 | Duration: 00:00:13 | Frames: 400
+2026-04-25 19:54:49,532 [INFO] ingestion — Extracted 14 frames in 0.20s (68.4 frames/sec) from 'sample.mp4'
+2026-04-25 19:54:49,533 [INFO] ingestion — Total frames extracted: 14
+2026-04-25 19:54:49,533 [INFO] __main__ — Extracted 14 frames in 0.22s
+2026-04-25 19:54:49,533 [INFO] __main__ — ============================================================
+2026-04-25 19:54:49,534 [INFO] __main__ — STEP 2/3: Generating CLIP embeddings
+2026-04-25 19:54:49,534 [INFO] __main__ — ============================================================
+2026-04-25 19:54:49,534 [INFO] embed — Loading CLIP model on cpu...
+2026-04-25 19:54:50,334 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:50,653 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:50,655 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 19:54:50,949 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:51,257 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:51,547 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:51,855 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:52,147 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:54:52,197 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 19:54:52,527 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:52,812 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:54:52,840 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 19:54:53,133 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:54:53,168 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 19:54:53,491 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:54:53,518 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 19:54:53,823 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:54,118 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 19:54:55,659 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 19:54:55,686 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 19:54:56,007 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:56,297 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:56,606 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-25 19:54:56,895 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:57,189 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32 "HTTP/1.1 200 OK"
+2026-04-25 19:54:57,522 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/main "HTTP/1.1 200 OK"
+2026-04-25 19:54:57,850 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-25 19:54:58,211 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/refs%2Fpr%2F66 "HTTP/1.1 200 OK"
+2026-04-25 19:54:58,512 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 19:54:58,802 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors "HTTP/1.1 302 Found"
+2026-04-25 19:55:01,808 [INFO] embed — Processed 14/14 frames | 4.2 fps
+2026-04-25 19:55:01,814 [INFO] __main__ — Embedded 14 frames in 12.28s (1.1 frames/sec)
+2026-04-25 19:55:01,815 [INFO] __main__ — ============================================================
+2026-04-25 19:55:01,815 [INFO] __main__ — STEP 3/3: Building FAISS index
+2026-04-25 19:55:01,816 [INFO] __main__ — ============================================================
+2026-04-25 19:55:01,817 [INFO] index — Building FAISS index: 14 vectors, dim=512
+2026-04-25 19:55:01,820 [INFO] index — Index built in 0.00s | Total vectors: 14
+2026-04-25 19:55:01,926 [INFO] __main__ — 
+============================================================
+2026-04-25 19:55:01,926 [INFO] __main__ — INDEXING PIPELINE COMPLETE
+2026-04-25 19:55:01,927 [INFO] __main__ — ============================================================
+2026-04-25 19:55:01,927 [INFO] __main__ —   Frames indexed   : 14
+2026-04-25 19:55:01,927 [INFO] __main__ —   Embedding dim    : 512
+2026-04-25 19:55:01,927 [INFO] __main__ —   Total time       : 12.58s
+2026-04-25 19:55:01,927 [INFO] __main__ —   Throughput       : 1.1 frames/sec
+2026-04-25 19:55:01,928 [INFO] __main__ —   Peak memory      : 23.8 MB
+2026-04-25 19:55:01,928 [INFO] __main__ —   Benchmark saved  : results/benchmark.json
+2026-04-25 19:55:01,929 [INFO] __main__ — ============================================================
+2026-04-25 20:32:12,009 [INFO] __main__ — ============================================================
+2026-04-25 20:32:12,012 [INFO] __main__ — STEP 1/3: Video ingestion & frame extraction
+2026-04-25 20:32:12,012 [INFO] __main__ — ============================================================
+2026-04-25 20:32:12,430 [INFO] ingestion — Video: sample.mp4 | FPS: 29.97 | Duration: 00:00:13 | Frames: 400
+2026-04-25 20:32:12,745 [INFO] ingestion — Extracted 14 frames in 0.31s (44.6 frames/sec) from 'sample.mp4'
+2026-04-25 20:32:12,747 [INFO] ingestion — Total frames extracted: 14
+2026-04-25 20:32:12,747 [INFO] __main__ — Extracted 14 frames in 0.73s
+2026-04-25 20:32:12,748 [INFO] __main__ — ============================================================
+2026-04-25 20:32:12,748 [INFO] __main__ — STEP 2/3: Generating CLIP embeddings
+2026-04-25 20:32:12,748 [INFO] __main__ — ============================================================
+2026-04-25 20:32:12,749 [INFO] embed — Loading CLIP model on cpu...
+2026-04-25 20:32:13,618 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:13,927 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:14,212 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:14,213 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 20:32:14,501 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:14,795 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:15,080 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:15,355 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:32:15,393 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:32:15,709 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:16,004 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:32:16,027 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:32:16,309 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:32:16,346 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 20:32:16,687 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:32:16,712 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:32:17,017 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:17,311 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 20:32:18,982 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:32:19,017 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 20:32:19,337 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:19,614 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:19,908 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-25 20:32:20,194 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:20,476 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32 "HTTP/1.1 200 OK"
+2026-04-25 20:32:20,839 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/main "HTTP/1.1 200 OK"
+2026-04-25 20:32:21,180 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-25 20:32:21,576 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/refs%2Fpr%2F66 "HTTP/1.1 200 OK"
+2026-04-25 20:32:21,861 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:32:22,142 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors "HTTP/1.1 302 Found"
+2026-04-25 20:32:25,741 [INFO] embed — Processed 14/14 frames | 3.6 fps
+2026-04-25 20:32:25,747 [INFO] __main__ — Embedded 14 frames in 13.00s (1.1 frames/sec)
+2026-04-25 20:32:25,748 [INFO] __main__ — ============================================================
+2026-04-25 20:32:25,749 [INFO] __main__ — STEP 3/3: Building FAISS index
+2026-04-25 20:32:25,749 [INFO] __main__ — ============================================================
+2026-04-25 20:32:25,750 [INFO] index — Building FAISS index: 14 vectors, dim=512
+2026-04-25 20:32:25,755 [INFO] index — Index built in 0.00s | Total vectors: 14
+2026-04-25 20:32:25,860 [INFO] __main__ — 
+============================================================
+2026-04-25 20:32:25,860 [INFO] __main__ — INDEXING PIPELINE COMPLETE
+2026-04-25 20:32:25,861 [INFO] __main__ — ============================================================
+2026-04-25 20:32:25,861 [INFO] __main__ —   Frames indexed   : 14
+2026-04-25 20:32:25,861 [INFO] __main__ —   Embedding dim    : 512
+2026-04-25 20:32:25,862 [INFO] __main__ —   Total time       : 13.83s
+2026-04-25 20:32:25,862 [INFO] __main__ —   Throughput       : 1.1 frames/sec
+2026-04-25 20:32:25,862 [INFO] __main__ —   Peak memory      : 23.8 MB
+2026-04-25 20:32:25,863 [INFO] __main__ —   Benchmark saved  : results/benchmark.json
+2026-04-25 20:32:25,863 [INFO] __main__ — ============================================================
+2026-04-25 20:35:59,703 [INFO] index — Loaded index (14 vectors) and 14 metadata records.
+2026-04-25 20:35:59,703 [INFO] embed — Loading CLIP model on cpu...
+2026-04-25 20:36:00,526 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:00,805 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:00,807 [WARNING] huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-25 20:36:01,093 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:01,375 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:01,673 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:01,971 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:02,249 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:36:02,290 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:36:02,601 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:02,886 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:36:02,918 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:36:03,229 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:36:03,264 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 20:36:03,602 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:36:03,631 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-04-25 20:36:03,931 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:04,223 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-04-25 20:36:04,772 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-25 20:36:04,802 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/openai/clip-vit-base-patch32/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json "HTTP/1.1 200 OK"
+2026-04-25 20:36:05,120 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:05,411 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:05,710 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-04-25 20:36:06,018 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:06,304 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32 "HTTP/1.1 200 OK"
+2026-04-25 20:36:06,604 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/main "HTTP/1.1 200 OK"
+2026-04-25 20:36:06,917 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/discussions?p=0 "HTTP/1.1 200 OK"
+2026-04-25 20:36:07,212 [INFO] httpx — HTTP Request: GET https://huggingface.co/api/models/openai/clip-vit-base-patch32/commits/refs%2Fpr%2F66 "HTTP/1.1 200 OK"
+2026-04-25 20:36:07,227 [INFO] index — FAISS search completed in 3.89ms
+2026-04-25 20:36:07,575 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-04-25 20:36:07,849 [INFO] httpx — HTTP Request: HEAD https://huggingface.co/openai/clip-vit-base-patch32/resolve/refs%2Fpr%2F66/model.safetensors "HTTP/1.1 302 Found"
+2026-04-25 20:37:09,938 [INFO] index — Loaded index (14 vectors) and 14 metadata records.
+2026-04-25 20:37:09,980 [INFO] index — FAISS search completed in 0.06ms
+2026-04-25 20:37:09,981 [INFO] query — Re-ranking top 14 candidates...
+2026-04-25 20:37:10,443 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-00.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:10,570 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-00.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:10,693 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-11.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:10,809 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-02.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:10,923 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-05.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,044 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-01.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,150 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-03.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,268 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-06.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,407 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-09.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,545 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-04.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,669 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-07.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,788 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-08.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:11,906 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-12.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'
+2026-04-25 20:37:12,025 [WARNING] query — Re-rank failed for frames\sample\sample__00-00-10.jpg: 'BaseModelOutputWithPooling' object has no attribute 'cpu'

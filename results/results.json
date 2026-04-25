@@ -1,0 +1,15 @@
+{
+  "query": "red vehicle parked",
+  "total_results": 1,
+  "timestamp": "2026-04-25T20:41:33",
+  "results": [
+    {
+      "frame_path": "frames\\sample\\sample__00-00-11.jpg",
+      "timestamp_sec": 11.611600000000001,
+      "timestamp_str": "00:00:11",
+      "video_path": "sample.mp4",
+      "score": 0.17978206276893616,
+      "query": "red vehicle parked"
+    }
+  ]
+}

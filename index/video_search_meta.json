@@ -1,0 +1,86 @@
+[
+  {
+    "frame_path": "frames\\sample\\sample__00-00-00.jpg",
+    "timestamp_sec": 0.0,
+    "timestamp_str": "00:00:00",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-00.jpg",
+    "timestamp_sec": 0.9676333333333333,
+    "timestamp_str": "00:00:00",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-01.jpg",
+    "timestamp_sec": 1.9352666666666667,
+    "timestamp_str": "00:00:01",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-02.jpg",
+    "timestamp_sec": 2.9029000000000003,
+    "timestamp_str": "00:00:02",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-03.jpg",
+    "timestamp_sec": 3.8705333333333334,
+    "timestamp_str": "00:00:03",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-04.jpg",
+    "timestamp_sec": 4.838166666666667,
+    "timestamp_str": "00:00:04",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-05.jpg",
+    "timestamp_sec": 5.8058000000000005,
+    "timestamp_str": "00:00:05",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-06.jpg",
+    "timestamp_sec": 6.773433333333333,
+    "timestamp_str": "00:00:06",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-07.jpg",
+    "timestamp_sec": 7.741066666666667,
+    "timestamp_str": "00:00:07",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-08.jpg",
+    "timestamp_sec": 8.7087,
+    "timestamp_str": "00:00:08",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-09.jpg",
+    "timestamp_sec": 9.676333333333334,
+    "timestamp_str": "00:00:09",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-10.jpg",
+    "timestamp_sec": 10.643966666666667,
+    "timestamp_str": "00:00:10",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-11.jpg",
+    "timestamp_sec": 11.611600000000001,
+    "timestamp_str": "00:00:11",
+    "video_path": "sample.mp4"
+  },
+  {
+    "frame_path": "frames\\sample\\sample__00-00-12.jpg",
+    "timestamp_sec": 12.579233333333333,
+    "timestamp_str": "00:00:12",
+    "video_path": "sample.mp4"
+  }
+]
