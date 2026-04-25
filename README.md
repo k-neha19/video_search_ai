@@ -409,16 +409,3 @@ video-search-ai/
 │
 └── eval/
     └── test_queries.json # Annotated ground truth for evaluation
-```
-
----
-
-## Demo Video
-
-*Link to be added — YouTube or Google Drive walkthrough covering architecture, live query demo, and key design decisions.*
-
----
-
-## License
-
-MIT
